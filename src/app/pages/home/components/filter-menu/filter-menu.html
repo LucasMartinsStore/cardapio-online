@@ -1,0 +1,13 @@
+<div class="filter-menu">
+  <div class="filter-buttons">
+    @for (category of categories; track category.value) {
+    <button
+      class="filter-btn"
+      [class.active]="selectedCategory() === category.value"
+      (click)="onCategorySelect(category.value)"
+    >
+      {{ category.label }}
+    </button>
+    }
+  </div>
+</div>
