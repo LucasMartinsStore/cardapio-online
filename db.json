@@ -2,35 +2,35 @@
   "menuItems": [
     {
       "id": 1,
-      "title": "Caesar Salad",
-      "description": "Fresh romaine lettuce with Caesar dressing, croutons, and parmesan cheese.",
+      "title": "Salada Caesar",
+      "description": "Alface romana fresca com molho Caesar, croutons e queijo parmesão.",
       "price": 18.5,
       "imageUrl": "https://example.com/images/caesar-salad.jpg",
-      "category": "starter"
+      "category": "entrada"
     },
     {
       "id": 2,
-      "title": "Grilled Chicken",
-      "description": "Juicy grilled chicken breast served with seasonal vegetables.",
+      "title": "Frango Grelhado",
+      "description": "Peito de frango grelhado suculento servido com legumes da estação.",
       "price": 32.0,
       "imageUrl": "https://example.com/images/grilled-chicken.jpg",
-      "category": "main_course"
+      "category": "prato"
     },
     {
       "id": 3,
-      "title": "Chocolate Cake",
-      "description": "Rich chocolate cake with a molten chocolate center.",
+      "title": "Bolo de Chocolate",
+      "description": "Bolo de chocolate rico com centro de chocolate derretido.",
       "price": 15.0,
       "imageUrl": "https://example.com/images/chocolate-cake.jpg",
-      "category": "dessert"
+      "category": "sobremesa"
     },
     {
       "id": 4,
-      "title": "Lemonade",
-      "description": "Refreshing homemade lemonade.",
+      "title": "Limonada",
+      "description": "Limonada caseira refrescante.",
       "price": 8.0,
       "imageUrl": "https://example.com/images/lemonade.jpg",
-      "category": "drink"
+      "category": "bebida"
     }
   ]
 }
