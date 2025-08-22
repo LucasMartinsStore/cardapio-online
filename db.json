@@ -1,0 +1,36 @@
+{
+  "menuItems": [
+    {
+      "id": 1,
+      "title": "Caesar Salad",
+      "description": "Fresh romaine lettuce with Caesar dressing, croutons, and parmesan cheese.",
+      "price": 18.5,
+      "imageUrl": "https://example.com/images/caesar-salad.jpg",
+      "category": "starter"
+    },
+    {
+      "id": 2,
+      "title": "Grilled Chicken",
+      "description": "Juicy grilled chicken breast served with seasonal vegetables.",
+      "price": 32.0,
+      "imageUrl": "https://example.com/images/grilled-chicken.jpg",
+      "category": "main_course"
+    },
+    {
+      "id": 3,
+      "title": "Chocolate Cake",
+      "description": "Rich chocolate cake with a molten chocolate center.",
+      "price": 15.0,
+      "imageUrl": "https://example.com/images/chocolate-cake.jpg",
+      "category": "dessert"
+    },
+    {
+      "id": 4,
+      "title": "Lemonade",
+      "description": "Refreshing homemade lemonade.",
+      "price": 8.0,
+      "imageUrl": "https://example.com/images/lemonade.jpg",
+      "category": "drink"
+    }
+  ]
+}
