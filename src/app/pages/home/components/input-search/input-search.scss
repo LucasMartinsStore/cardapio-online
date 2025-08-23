@@ -56,7 +56,6 @@
     color: #007bff;
   }
 
-  // Responsividade para tablets
   @media (max-width: 768px) {
     width: calc(100% - 3rem);
     margin-top: 1.5rem;
@@ -77,7 +76,6 @@
     }
   }
 
-  // Responsividade para smartphones
   @media (max-width: 480px) {
     width: calc(100% - 2rem);
     margin-top: 1rem;
@@ -98,7 +96,6 @@
     }
   }
 
-  // Responsividade para telas muito pequenas
   @media (max-width: 320px) {
     width: calc(100% - 1.5rem);
 
