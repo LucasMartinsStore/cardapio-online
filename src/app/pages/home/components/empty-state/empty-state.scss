@@ -1,0 +1,159 @@
+.no-items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  text-align: center;
+  font-family: var(--font-family);
+  min-height: 300px;
+  background: linear-gradient(
+    135deg,
+    var(--neutral-color-light) 0%,
+    rgba(245, 245, 245, 0.5) 100%
+  );
+  border-radius: 16px;
+  border: 2px dashed #e0e0e0;
+  margin: 2rem 0;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(
+      circle,
+      rgba(255, 107, 0, 0.03) 0%,
+      transparent 70%
+    );
+    animation: pulse 4s ease-in-out infinite;
+    z-index: 1;
+  }
+
+  p {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--neutral-color-dark);
+    margin: 0;
+    opacity: 0.8;
+    z-index: 2;
+    position: relative;
+    line-height: 1.5;
+    max-width: 400px;
+
+    &::before {
+      content: "Ops! ";
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+  }
+
+  .suggestion {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    z-index: 2;
+    position: relative;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.03;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.06;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.no-items:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+
+  &::after {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+  }
+
+  p {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+  }
+}
+
+@media (max-width: 768px) {
+  .no-items {
+    padding: 3rem 1.5rem;
+    min-height: 250px;
+    margin: 1.5rem 0;
+
+    &::after {
+      font-size: 3rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      font-size: 1.125rem;
+    }
+
+    .suggestion {
+      font-size: 0.85rem;
+      margin-top: 1rem;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .no-items {
+    padding: 2rem 1rem;
+    min-height: 200px;
+    border-radius: 12px;
+
+    &::after {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    .suggestion {
+      font-size: 0.8rem;
+      margin-top: 0.75rem;
+    }
+  }
+}
+
+// Variação para diferentes tipos de empty state
+.no-items.search-empty {
+  p::before {
+    content: "Nada encontrado! ";
+  }
+}
+
+.no-items.filter-empty {
+  p::before {
+    content: "Categoria vazia! ";
+  }
+}
