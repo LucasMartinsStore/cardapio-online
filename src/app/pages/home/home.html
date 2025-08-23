@@ -1,2 +1,14 @@
 <app-input-search />
 <app-filter-menu (filterChanged)="onFilterChanged($event)" />
+
+<div class="menu-grid">
+  @for (item of filteredItems; track item.id) {
+  <app-card-item [menuItem]="item" (addToCart)="onAddToCart($event)">
+  </app-card-item>
+  } @empty {
+  <app-empty-state
+    [message]="selectedCategory ? 'Nenhum item encontrado para esta categoria.' : 'Nenhum item disponível no momento.'"
+  >
+  </app-empty-state>
+  }
+</div>
